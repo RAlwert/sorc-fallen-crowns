@@ -4,7 +4,7 @@ Want to play SORC before it is released? There is room for 30 testers on iPhone 
 
 SORC is a fantasy action RPG for your phone. Pick one of five classes and play from level 1 to 100.
 
-## iPhone (iOS 15 or later)
+## iPhone (iOS 16 or later)
 
 1. Install Apple's free app [TestFlight](https://apps.apple.com/app/testflight/id899247664).
 2. Open **[this link on your iPhone](https://testflight.apple.com/join/rFgU8Tr1)** and accept the test.
