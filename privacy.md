@@ -19,8 +19,10 @@ the game has no server that your data could be sent to.
 
 ## Playing against someone nearby
 
-If you choose to play against another person, your phone looks for other players near you, over Wi-Fi or Bluetooth. Your phone asks
-for permission first where it needs to. During this, the other players' phones receive:
+The first release has battlegrounds against computer players only, and this section does not apply to it. Some test versions,
+and perhaps later releases, also have matches between people. If you choose to play against another person there, your phone
+looks for other players near you, over Wi-Fi or Bluetooth. Your phone asks for permission first where it needs to. During
+this, the other players' phones receive:
 
 - your phone's name as the system gives it to the game (often just the model, for example "iPhone"; it can include your own
   name if you named your phone after yourself),
