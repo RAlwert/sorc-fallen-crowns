@@ -1,0 +1,4 @@
+title: "SORC: Fallen Crowns"
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
