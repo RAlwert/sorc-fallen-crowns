@@ -1,6 +1,6 @@
 # Beta test: SORC: Fallen Crowns
 
-Want to play SORC before it is released? There is room for 30 testers on iPhone and 30 on Android. The test is free.
+Want to help test upcoming versions of SORC? There is room for 30 testers on iPhone and 30 on Android. The test is free.
 
 SORC is a fantasy action RPG for your phone. Pick one of five classes and play from level 1 to 100.
 
