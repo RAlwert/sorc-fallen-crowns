@@ -1,6 +1,6 @@
 # Privacy policy for SORC: Fallen Crowns
 
-Last updated: 22 December 2026
+Last updated: 31 December 2026
 
 SORC: Fallen Crowns ("SORC") is a game for iPhone and Android phones, made by Ralwert.
 
@@ -16,6 +16,12 @@ the game has no server that your data could be sent to.
   turn them off in the game or in your phone's settings at any time.
 - **Technical log.** The game may write a small file on your phone when something goes wrong, for example when a hero falls
   through the ground. It is not sent anywhere.
+
+## Ratings
+
+After a boss win, the game may ask your phone's store to show its own rating card, a few times a year at most. What you answer
+goes straight to Apple or Google under their privacy policies, and a review you write there is public. The game is not told
+whether you answered or what you said. It only remembers, on your phone, the day it last asked.
 
 ## Playing against someone nearby
 
